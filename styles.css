@@ -19,10 +19,21 @@ body {
 }
 
 button {
-    background: #6c63ff;
+    background: #4c4a83;
     color: white;
     border: none;
     padding: 10px 20px;
+    width: 5rem;
+    border-radius: .5rem;
+    transition: .2s;
+}
+
+button:hover {
+    background-color: #2a22c3d5;
+    cursor: pointer;
+    width: 5.5rem;
+    border-radius: .3rem;
+    text-align: center;
 }
 
 h1 {
